@@ -1,0 +1,10 @@
+{
+  "description": "Create visually stunning, interactive accordion card layouts for e-commerce categories with smooth transitions and customizable designs to enhance user engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
